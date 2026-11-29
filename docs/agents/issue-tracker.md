@@ -21,7 +21,7 @@ File issues only into the user's own repo. Never file into `mattpocock/skills` (
 ## Repo conventions
 
 - Run `gh` with `--repo jbcrane13/AgentBoard` when outside a clone.
-- Labels follow the `type:*`, `priority:*` and `status:*` vocabulary (one `status:*` at a time; see `docs/agents/triage-labels.md`). Triage roles map to labels in `docs/agents/triage-labels.md`.
+- Labels follow the `type:*`, `priority:*` and `status:*` vocabulary (one `status:*` at a time). Triage roles and the one-state rule are in `docs/agents/triage-labels.md`.
 
 ## Pull requests as a triage surface
 
