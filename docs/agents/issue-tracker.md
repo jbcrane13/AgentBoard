@@ -21,7 +21,7 @@ File issues only into the user's own repo. Never file into `mattpocock/skills` (
 ## Repo conventions
 
 - Run `gh` with `--repo jbcrane13/AgentBoard` when outside a clone.
-- Labels follow the `type:*`, `priority:*` and `status:*` vocabulary (one `status:*` at a time; see `AGENTS.md`). Triage roles map to labels in `docs/agents/triage-labels.md`.
+- Labels follow the `type:*`, `priority:*` and `status:*` vocabulary (one `status:*` at a time; see `docs/agents/triage-labels.md`). Triage roles map to labels in `docs/agents/triage-labels.md`.
 
 ## Pull requests as a triage surface
 
@@ -47,7 +47,7 @@ Read it as in **Read an issue** above.
 
 Used by `/wayfinder`. The **map** is a single issue with **child** issues as tickets.
 
-- **Map**: a single issue labelled `wayfinder:map`, holding the Notes / Decisions-so-far / Fog body. `gh issue create --label wayfinder:map`.
+- **Map**: a single issue labelled `wayfinder:map`, holding the Notes / Decisions-so-far / Fog body. `gh issue create --label wayfinder:map`. These `wayfinder:*` labels don't exist in this repo yet: create each one on first use (`gh label create wayfinder:map`), because `gh issue create --label` fails on an unknown label.
 - **Child ticket**: an issue linked to the map as a GitHub sub-issue (see **Make an issue a sub-issue of a parent**). Where sub-issues aren't enabled, add the child to a task list in the map body and put `Part of #<map>` at the top of the child body. Labels: `wayfinder:<type>` (`research`/`prototype`/`grilling`/`task`). Once claimed, the ticket is assigned to the driving dev.
 - **Blocking**: see **Blocking** under Conventions.
 - **Frontier query**: list the map's open children (`gh issue list --state open`, scoped to the map's sub-issues / task list), drop any with an open blocker (see **Count open blockers**, or an open issue in the `Blocked by` line) or an assignee; first in map order wins.

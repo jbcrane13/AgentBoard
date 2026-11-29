@@ -13,5 +13,3 @@ The skills speak in terms of five canonical triage roles. This file maps those r
 When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the corresponding label string from this table.
 
 An issue carries one state role at a time. `status:needs-info` and `status:ready` are `status:*` labels, and an issue holds only one `status:*` label at once: remove the previous state label when you apply the next.
-
-Edit the "Label in our tracker" column to match whatever vocabulary you actually use.
