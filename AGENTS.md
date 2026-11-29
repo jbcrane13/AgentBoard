@@ -24,6 +24,24 @@ gh issue edit <number> --repo jbcrane13/AgentBoard --add-label "status:in-progre
 gh issue close <number> --repo jbcrane13/AgentBoard --comment "Done: <summary>"
 ```
 
+## Worktree setup
+
+Run `bash scripts/setup-worktree.sh` in every new worktree before starting work. It is noninteractive and rerunnable: it checks that Xcode, XcodeGen, SwiftLint and SwiftFormat are installed (it never installs them) and enables and verifies the codex-review gate through `~/.claude/scripts/enable-review-gate.sh` (set `SKIP_REVIEW_GATE=1` on a host without Codex). It leaves the committed Xcode project alone: run `xcodegen generate` after editing `project.yml` and commit the result. Setup also leaves secrets, builds, tests, branches, pulls and pushes alone. `scripts/setup.sh` is the one-time machine setup (it runs `brew install`), not a worktree setup.
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues on `jbcrane13/AgentBoard`, through the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five triage roles map to this repo's labels: `triage`, `status:needs-info`, `status:ready`, `needs:blake`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` at the root and the architecture records in `docs/ADR.md`. See `docs/agents/domain.md`.
+
 ## Landing the Plane (Session Completion)
 
 **When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.
