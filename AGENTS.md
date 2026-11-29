@@ -40,7 +40,7 @@ The five triage roles map to this repo's labels: `triage`, `status:needs-info`, 
 
 ### Domain docs
 
-Single-context: `GLOSSARY.md` at the root and the architecture records in `docs/ADR.md`. See `docs/agents/domain.md`.
+Single-context: the architecture records are in `docs/ADR.md`. `GLOSSARY.md` at the repo root is created when the first domain term is defined; read it if present. See `docs/agents/domain.md`.
 
 ## Landing the Plane (Session Completion)
 
